@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  max-width: 600px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 10px rgba(92, 90, 90, 0.7);
+  background-color: #f4f6f9;
+}
+input,
+select,
+button {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+#addBtn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+#balance {
+  margin-top: 20px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+#income {
+  color: green;
+  font-size: 18px;
+  font-weight: 600;
+}
+#expense {
+  color: red;
+  font-size: 18px;
+  font-weight: 600;
+}
+.transaction {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #f9f9f9;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+.transaction:hover {
+  transform: translateY(-3px);
+}
+.transaction p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #444;
+}
+.transaction p:first-child {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.transaction p:nth-child(2) {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+.transaction p:nth-child(3),
+.transaction p:nth-child(4) {
+  color: #777;
+  font-size: 14px;
+  text-transform: capitalize;
+  margin: 4px 0;
+}
+.delete-btn {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+.delete-btn:hover {
+  background: #b71c1c;
+}
+.income {
+  border-left: 5px solid green;
+}
+.expense {
+  border-left: 5px solid red;
+}
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.amount {
+  font-size: 24px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 8px;
+}
+.details {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
